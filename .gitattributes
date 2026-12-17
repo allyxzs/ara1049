@@ -1,0 +1,4 @@
+src/*.ts linguist-language=TypeScript
+tests/*.ts linguist-language=TypeScript
+tools/* linguist-vendored
+assets/* linguist-vendored
